@@ -1,0 +1,11 @@
+#region Gradle
+/gradlew        text eol=lf
+#endregion 
+
+#region Java
+*.jar           binary
+#endregion 
+
+#region Windows
+*.bat           text eol=crlf
+#endregion 

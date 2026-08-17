@@ -1,0 +1,17 @@
+#region Visual Studio Code
+.vscode/
+*.code-workspace
+#endregion
+
+#region Java
+bin/
+build/
+run/
+#endregion
+
+#region Gradle
+.gradle/
+
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+#endregion
